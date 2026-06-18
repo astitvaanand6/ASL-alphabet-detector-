@@ -76,3 +76,4 @@ https://www.kaggle.com/datasets/grassknoted/asl-alphabet
 this is the one i used 
 also the folder in which this file is going to be in make sure to add another file with the name "asl_alphabet_train" in which u keep the dataset
 Also is my first ever upload here so please forgive if i make any mistakes
+I did try to label each block and variable as good as i can so if there are any shortcomming please tell
